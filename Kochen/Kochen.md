@@ -12,6 +12,8 @@
 
 # Rapanello
 
+[TORTA DI PANE ANTICA RICETTA con MELE e CIOCCOLATA Rapanello](https://www.youtube.com/watch?v=SIbl8IGGAF4)   
+
 [FAT-FREE Creamy Apple Roll Auto-dubbed Rapanello](https://www.youtube.com/watch?v=6AnN3gDxt-I&t=13s)  
 
 [Panforte di Siena ricetta del PANFORTE dolci di Natale Rapanello](https://www.youtube.com/watch?v=Px1wSHR6OPo&t=17s)   

@@ -14,38 +14,7 @@
 
 ---
 
-## Our Lady of Soufanieh (Damascus Syria)
 
-[Proof that Catholicism is Real | Our Lady of Soufanieh Capturing Catholicism](https://www.youtube.com/watch?v=c7LuK9UsQ78)  
-
-[The Police Tried to Debunk Her Miracle. They Couldn't. Capturing Catholicism](https://www.youtube.com/watch?v=B0gubsc6Wws&t=34s)   
-
-[A Real Miracle Caught on Camera? Capturing Catholicism](https://www.youtube.com/watch?v=oiYmFOQFs_c)  
-
-```
-My children remember God, for God is with us.
-You know everything and yet you know nothing.
-Your knowledge is incomplete, but the day will come
-when you will know all things the way God konws me.
-Do good to those who do evil, and do not trat anyone badly.
-I have given you oil, even more than you asked for.
-I shall gove you something more powerfull than oil.
-Repent and have faith.
-Remember me in your joy.
-Annouce my son Emmanuel. 
-He who announce Him is saved.
-He who does not, his faith is worthless.
-Love one another.
-I do not ask for money ot give to churces,
-nor for money to distribute to the poor.
-I am asking for love.
-Those who give money to the poor in churces, 
-but have no love are nothing.
-I shall visit homes more frquently, because 
-those who go to church sometimes do not go there to pray.
-I am not asking you to build me a church but a shrine.
-Give. Do not turn away anyone who ask for help.
-```
 
 ---
 
@@ -75,36 +44,7 @@ Give. Do not turn away anyone who ask for help.
 
 ---
 
-# The Miracle of Our Lady of Guadalupe
 
-[Our Lady of Guadalupe](https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe)   
-
-[4 Inexplicable Facts about the Tilma of Guadalupe Sips with Serra and Magis Center](https://www.youtube.com/watch?v=AvlyZvoz8Fw)  
-
-[What People Forget About Our Lady of Guadalupe - Ascension Presents](https://www.youtube.com/watch?v=8_UFq1AFoBM)  
-
-[A Compilation of Mind-Blowing Insights About Our Lady of Guadalupe Theology of the Body Institute](https://www.youtube.com/watch?v=h-CXyPWA4KA)  
-
-The Miracle of Our Lady of Guadalupe refers to the December 1531 apparitions of the Virgin Mary to an indigenous convert named Juan Diego on Tepeyac Hill near Mexico City. When Juan Diego opened his cloak (tilma) before the bishop, fresh winter roses fell out, and an unexplained, enduring image of the Virgin miraculously appeared on the fabric. [1] (https://www.denvercatholic.org/our-lady-of-guadalupe-the-miracle-that-changed-history), [2] (https://thewaywardcatholic.com/2025/12/27/the-miracles-of-our-lady-of-guadalupe-explained/), [3] (https://www.britannica.com/question/What-was-the-miracle-of-Our-Lady-of-Guadalupe)
-
-The Apparitions
-
-• Dates: December 9 through December 12, 1531.
-• Location: Tepeyac Hill, on the edge of modern Mexico City.
-• Visionary: St. Juan Diego Cuauhtlatoatzin, an indigenous Nahua convert.
-• Request: The Virgin Mary asked for a sacred shrine to be built on the hill to show her love and compassion. [1] (https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe), [2] (https://www.nationalshrine.org/blog/st-juan-diego-and-the-miracle-of-our-lady-of-guadalupe/), [3] (https://guadalupeshrine.org/our-lady-of-guadalupe-shrine/), [4] (https://www.catholicjourneys.com/unveil-the-miracles-of-our-lady-on-a-guadalupe-pilgrimage-in-mexico/), [5] (https://www.britannica.com/question/What-was-the-miracle-of-Our-Lady-of-Guadalupe)
-
-The Miraculous Sign
-
-• The Roses: To convince the skeptical bishop (Juan de Zumárraga), Mary made out-of-season, native Castilian roses bloom on the freezing winter hillside. [1] (https://www.catholicjourneys.com/unveil-the-miracles-of-our-lady-on-a-guadalupe-pilgrimage-in-mexico/), [2] (https://www.denvercatholic.org/our-lady-of-guadalupe-the-miracle-that-changed-history)
-• The Tilma Image: When Juan Diego poured the roses from his cactus-fiber cloak, a life-sized, olive-skinned image of the Virgin was found imprinted on the material. [1] (https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe), [2] (https://thewaywardcatholic.com/2025/12/27/the-miracles-of-our-lady-of-guadalupe-explained/)
-• Preservation: The coarse fabric has defied normal decay, surviving for nearly 500 years in humid conditions without losing its vibrant colors. [1] (https://www.britannica.com/question/What-was-the-miracle-of-Our-Lady-of-Guadalupe), [2] (https://thewaywardcatholic.com/2025/12/27/the-miracles-of-our-lady-of-guadalupe-explained/)
-
-Historical & Cultural Impact
-
-• Mass Conversions: The event helped bridge indigenous and Spanish cultures, leading millions of Aztec people to embrace Catholicism. [1] (https://ewtn.co.uk/chpop-7-miracles-that-reveal-our-lady-of-guadalupes-powerful-intercession/), [2] (https://app.formed.org/app/videos/578780)
-• The Basilica: The original tilma is preserved today inside the Basilica of Our Lady of Guadalupe in Mexico City, one of the most-visited Catholic shrines in the world. [1] (https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe)
-• Feast Day: Celebrated annually on December 12. [1] (https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe)
 
 ---
 

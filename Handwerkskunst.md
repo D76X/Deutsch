@@ -1,5 +1,7 @@
 # Handwerkskunst
 
+[How to build a motor plane | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=1cEnNKno048)   
+
 [How to build a bicycle | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=ZUK7SKumutQ)  
 
 [How to plaster walls with clay | SWR Handwerkskunst](https://www.youtube.com/watch?v=rNaYKCUnRCE)   
@@ -39,6 +41,8 @@
 # ARTEfernweh
 
 [@ARTEfernweh](https://www.youtube.com/@ARTEfernweh)  
+
+[Kintoa, ein Schwein wie kein anderes | 360° Reportage Reupload | ARTE Fernweh](https://www.youtube.com/watch?v=_vdTtpqo144)  
 
 [Sibirien: Die Eisstraße ins Polarmeer | GEO Reportage | ARTE Fernweh](https://www.youtube.com/watch?v=2ipxFUxma1k&t=2s)  
 

@@ -1,6 +1,8 @@
 
 # Arbeit
 
+[The Church Needs Catholic Entrepreneurs Breaking In The Habit](https://www.youtube.com/watch?v=69XyvNgrIKg&t=165s)    
+
 [Straightforward Career and Job Advice Ascension Presents](https://www.youtube.com/watch?v=v0ULaU1OC-o)   
 
 [I’m Not Good at My Job — Is the Lord Telling Me to Quit? Desiring God](https://www.youtube.com/watch?v=mhZSnfxcAC8)  

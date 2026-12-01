@@ -1,5 +1,7 @@
 # Handwerkskunst
 
+[How to make a hunting rifle | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=le_4_O5K4dY)   
+
 [How to build a motor plane | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=1cEnNKno048)   
 
 [How to build a bicycle | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=ZUK7SKumutQ)  
@@ -50,7 +52,13 @@
 
 # Arte DE
 
+[Franz von Assisi - Der Grenzgänger | Doku HD | ARTE ARTEde](https://www.youtube.com/watch?v=scufuDUxxsM)
+
 [Mit Impfungen gegen schwarzen Hautkrebs | ARTE Re: Reupload ARTEde](https://www.youtube.com/watch?v=PiK_kmOh3b0&t=25s)  
+
+[Infinitesimal - auf zum Allerkleinsten | Mathewelten Reupload | ARTE ARTEde](https://www.youtube.com/watch?v=vhLbOuKBEI4)   
+
+[Strömungsmechanik: Alles im Fluss! | Impulse | ARTE ARTEde](https://www.youtube.com/watch?v=yzQjCFdbRTc)  
 
 [Workuta - Russlands vergessene Stadt in der Arktis | ARTE Re: ARTEde](https://www.youtube.com/watch?v=49FUufuEQeg)   
 

@@ -4,6 +4,8 @@
 
 [Mary's Sinlessness: A Biblical Documentary vaticancatholic.com](https://www.youtube.com/watch?v=ZTVyptxPQ04&t=3s)  
 
+[Virgin Mary Appears to Harvard Professor on Thanksgiving. WHAT HAPPENS NEXT IS UNBELIEVABLE. Daily Dose of Christ](https://www.youtube.com/watch?v=rXh7BY95sfA)   
+
 ---
 
 # Our Lady of Kibeho aka  Our Lady of Sorrows

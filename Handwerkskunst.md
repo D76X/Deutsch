@@ -1,5 +1,7 @@
 # Handwerkskunst
 
+[How to Insulate a Roof with Natural Materials | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=FGqSNc5U2LY)   
+
 [How to build a bicycle | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=ZUK7SKumutQ)  
 
 [How to plaster walls with clay | SWR Handwerkskunst](https://www.youtube.com/watch?v=rNaYKCUnRCE)   
@@ -42,14 +44,25 @@
 
 [Sibirien: Die Eisstraße ins Polarmeer | GEO Reportage | ARTE Fernweh](https://www.youtube.com/watch?v=2ipxFUxma1k&t=2s)  
 
+[Zu Besuch in der Bretagne, Frankreich | Zu Tisch | ARTE Fernweh](https://www.youtube.com/watch?v=Xh0L1xzFj9A)   
+
 ---
 
-# Arte DE
+# ARTEdE
+
+
+[Algorithmen: Schritt für Schritt zum Ziel | Impulse | ARTE ARTEde](https://www.youtube.com/watch?v=8diDjMNWi7A)  
 
 [Mit Impfungen gegen schwarzen Hautkrebs | ARTE Re: Reupload ARTEde](https://www.youtube.com/watch?v=PiK_kmOh3b0&t=25s)  
 
 [Workuta - Russlands vergessene Stadt in der Arktis | ARTE Re: ARTEde](https://www.youtube.com/watch?v=49FUufuEQeg)   
 
 [Wie Russen Urlaub machen | Tracks East Reupload | ARTE ARTEde](https://www.youtube.com/watch?v=UlbeKrLP9j8)  
+
+---
+
+# NDR Doku
+
+[Hausmannskost aus Bienes Schlemmergrill bei Lübeck | Die Nordreportage | NDR Doku - Imbiss im sieben quadratmeter](https://www.youtube.com/watch?v=R-LCD27vKlk)  
 
 ---

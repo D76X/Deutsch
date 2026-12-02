@@ -1,3 +1,43 @@
+# Kochen
+
+[Pasta e cavolfiore al forno](https://www.misya.info/ricetta/pasta-e-cavolfiore-al-forno.htm)
+
+[Here is the English translation of Flavia Imperatore's **Baked Pasta with Cauliflower** (*Pasta e cavolfiore al forno*) from Misya.info.](https://share.gemini.google/JaKEDQ8STWps)
+
+## Overview & Ingredients
+
+* **Servings:** 6
+* **Prep time:** 20 minutes
+* **Bake time:** 20–30 minutes (listed as 20 minutes in the summary; 20–30 minutes in the baking step)
+* **Total time:** ~40–50 minutes
+
+**Ingredients:**
+
+* **Pasta:** 500 g (the author used *pipe rigate*, ridged curved tubes)
+* **Cauliflower:** 1 head
+* **Béchamel sauce:** 500 ml
+* **Grated Parmesan cheese:** 25 g (plus extra for topping)
+* **Speck:** 100 g
+* **Provola cheese:** 250 g
+* **Garlic:** 1 clove
+* **Olive oil:** 2 tbsp (plus a little extra for the pan/sautéing)
+* **Salt:** to taste
+* **Black pepper:** to taste
+* **Breadcrumbs:** as needed
+
+## Instructions
+
+1. **Prep the cauliflower:** Trim away the outer leaves, separate the florets from the core, and rinse them under running water.
+2. **Steam:** Steam the cauliflower florets for about 10 minutes.
+3. **Sauté garlic and cauliflower:** Lightly brown the garlic clove in a saucepan with a drizzle of olive oil. Add the steamed cauliflower, toss for 1 minute to flavor, season with salt, and turn off the heat.
+4. **Blend:** Purée the cauliflower.
+5. **Make the sauce:** Stir in the béchamel sauce and grated Parmesan cheese until smooth and combined.
+6. **Cook the pasta:** Boil the pasta until *al dente*, drain it, and add it to the bowl with the cauliflower sauce.
+7. **Add speck and provola:** Dice the speck and provola, add them to the pasta, and mix well so everything is evenly distributed.
+8. **Bake:** Transfer the pasta to a greased ovenproof dish (the recipe notes a buttered baking dish), top with breadcrumbs and the remaining Parmesan, and bake in a preheated fan oven at **200°C** with the grill/broiler on for **20–30 minutes**, or until well browned and gratinéed.
+9. **Rest and serve:** Let the baked pasta cool slightly until warm before slicing and serving.
+
+---
 
 [Famous German apple and pear cake that delights people worldwide! Very juicy! Baker's secrets](https://www.youtube.com/watch?v=1guNDUrmaZ4)  
 

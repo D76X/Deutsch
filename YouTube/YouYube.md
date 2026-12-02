@@ -1,3 +1,56 @@
-# So geht YouTube
+# So geht YouTube (Erfolg auf YouTube)
 
 [So geht YouTube](https://www.youtube.com/@SogehtYouTube/playlists)
+
+---
+
+# [Erste Schritt auf YouTube - PLaylist](https://www.youtube.com/playlist?list=PLipJz-fzcvQWvaB4EijQke4t3iLBtmm6Q)
+
+---
+
+## 01. [YouTube-Kanal erstellen und einrichten: Die komplette Anleitung (2024) So geht YouTube](https://www.youtube.com/watch?v=rnCArBTP_kY&list=PLipJz-fzcvQWvaB4EijQke4t3iLBtmm6Q&index=1&t=1s)  
+
+### Wortschatz
+
+
+[überspringen](https://www.collinsdictionary.com/dictionary/german-english/%C3%BCberspringen)
+> einen Schritt überspringen
+Als dieser Schritt optional ist, kann man ihn natürlich überspringen.
+
+> die Kontowiederherstellung
+> falls erforderlich
+> widerherstellen => wiederher - stellen
+Eine zusätzliche E-Mail-Adresse wird, wenn sie vorhanden ist, auch optional eingegeben, 
+um, falls erforderlich, das Hauptkonto wiederherzustellen.
+
+[zuschicken](https://www.collinsdictionary.com/dictionary/german-english/zuschicken)
+> jdm etwas zuschicken
+Man wird von Google einen Code auf seine Telefonnummer zugeschickt bekommen, um das Konto zu verifizieren.
+
+> in jedem Fall nötig sein = das musst du immer machen
+Die Verifizierung des Kontos durch eine Telefonnummer ist in jedem Fall nötig.
+Man braucht in jedem Fall eine Telefonnummer, um die Verifizierung des Kontos auszuführen.
+
+[verifizieren](https://www.collinsdictionary.com/dictionary/german-english/verifizieren)
+> das Konto verifizieren
+Die Telefonnummer wird von Google genutzt um das Konto zu verifizieren
+
+> die Nummer > die Telefonnummer angeben
+> in den nächsten Schritt übergehen
+Wenn man in den nächsten Schritt übergeht, muss man eine Telefonnummer angeben.
+ein Passwort erstellen und bestätigen, bevor wir in den nächsten Schritte übergehen
+
+Die Variante (eine Variante zu..)
+Man kann hier natürlich die Variante, die am besten funktioniert.
+
+[vorstecken](https://www.collinsdictionary.com/dictionary/german-english/vorstecken)
+Das [Email](https://www.collinsdictionary.com/dictionary/german-english/email)
+> Die E-Mail-Adresse
+Die E-Mail-Adresse vorstecken
+Die E-Mail-Adresse in das Feld vorstecken
+
+Nehmen wir heir es zum Testzwecken einmal an, dass..
+Das hast etwas aufgeweicht.
+Das Video in Abschnitte aufteilen.
+
+---

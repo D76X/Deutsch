@@ -14,144 +14,24 @@
 
 ---
 
-## Our Lady of Soufanieh (Damascus Syria)
 
-[Proof that Catholicism is Real | Our Lady of Soufanieh Capturing Catholicism](https://www.youtube.com/watch?v=c7LuK9UsQ78)  
 
-[The Police Tried to Debunk Her Miracle. They Couldn't. Capturing Catholicism](https://www.youtube.com/watch?v=B0gubsc6Wws&t=34s)   
-
-[A Real Miracle Caught on Camera? Capturing Catholicism](https://www.youtube.com/watch?v=oiYmFOQFs_c)  
-
-```
-My children remember God, for God is with us.
-You know everything and yet you know nothing.
-Your knowledge is incomplete, but the day will come
-when you will know all things the way God konws me.
-Do good to those who do evil, and do not trat anyone badly.
-I have given you oil, even more than you asked for.
-I shall gove you something more powerfull than oil.
-Repent and have faith.
-Remember me in your joy.
-Annouce my son Emmanuel. 
-He who announce Him is saved.
-He who does not, his faith is worthless.
-Love one another.
-I do not ask for money ot give to churces,
-nor for money to distribute to the poor.
-I am asking for love.
-Those who give money to the poor in churces, 
-but have no love are nothing.
-I shall visit homes more frquently, because 
-those who go to church sometimes do not go there to pray.
-I am not asking you to build me a church but a shrine.
-Give. Do not turn away anyone who ask for help.
-```
 
 ---
 
-## Fatima
-
-[Fátima, Portugal](https://en.wikipedia.org/wiki/F%C3%A1tima,_Portugal)   
-
-[The Largest Miracle Of The 20th Century: Scientifically Proven Cameron Riecker](https://www.youtube.com/watch?v=0kB9QOAVrxI)
-
-[The Largest Miracle Since Jesus Just Proved Catholicism Cameron Riecker](https://www.youtube.com/watch?v=RedO0rmfaGM)   
-
-[Fatima, Portugal: The Story of the ‘Miracle of the Sun’](https://followthecamino.com/en/fatima-portugal-the-story-of-the-miracle-of-the-sun/)   
-
-[Miracle Expert Explains The Greatest Miracles Of The 20th Century Cameron Riecker and Magis Center](https://www.youtube.com/watch?v=VwCreT5UhZg)  
 
 ---
 
-# Lourdes
-
-[The Lourdes Miracle Doctors Still Can’t Explain Messenger of God](https://www.youtube.com/watch?v=lvydng-r-lA)   
 
 ---
 
-# Medjugorje
 
-[INCREDIBLE ! A Priest’s Near-Death Experience: “I Saw Jesus — Heaven Was Beyond Beautiful!” Tom Medjugorje](https://www.youtube.com/watch?v=o1enDBAxYLk)    
 
 ---
 
-# The Miracle of Our Lady of Guadalupe
-
-[Our Lady of Guadalupe](https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe)   
-
-[4 Inexplicable Facts about the Tilma of Guadalupe Sips with Serra and Magis Center](https://www.youtube.com/watch?v=AvlyZvoz8Fw)  
-
-[What People Forget About Our Lady of Guadalupe - Ascension Presents](https://www.youtube.com/watch?v=8_UFq1AFoBM)  
-
-[A Compilation of Mind-Blowing Insights About Our Lady of Guadalupe Theology of the Body Institute](https://www.youtube.com/watch?v=h-CXyPWA4KA)  
-
-The Miracle of Our Lady of Guadalupe refers to the December 1531 apparitions of the Virgin Mary to an indigenous convert named Juan Diego on Tepeyac Hill near Mexico City. When Juan Diego opened his cloak (tilma) before the bishop, fresh winter roses fell out, and an unexplained, enduring image of the Virgin miraculously appeared on the fabric. [1] (https://www.denvercatholic.org/our-lady-of-guadalupe-the-miracle-that-changed-history), [2] (https://thewaywardcatholic.com/2025/12/27/the-miracles-of-our-lady-of-guadalupe-explained/), [3] (https://www.britannica.com/question/What-was-the-miracle-of-Our-Lady-of-Guadalupe)
-
-The Apparitions
-
-• Dates: December 9 through December 12, 1531.
-• Location: Tepeyac Hill, on the edge of modern Mexico City.
-• Visionary: St. Juan Diego Cuauhtlatoatzin, an indigenous Nahua convert.
-• Request: The Virgin Mary asked for a sacred shrine to be built on the hill to show her love and compassion. [1] (https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe), [2] (https://www.nationalshrine.org/blog/st-juan-diego-and-the-miracle-of-our-lady-of-guadalupe/), [3] (https://guadalupeshrine.org/our-lady-of-guadalupe-shrine/), [4] (https://www.catholicjourneys.com/unveil-the-miracles-of-our-lady-on-a-guadalupe-pilgrimage-in-mexico/), [5] (https://www.britannica.com/question/What-was-the-miracle-of-Our-Lady-of-Guadalupe)
-
-The Miraculous Sign
-
-• The Roses: To convince the skeptical bishop (Juan de Zumárraga), Mary made out-of-season, native Castilian roses bloom on the freezing winter hillside. [1] (https://www.catholicjourneys.com/unveil-the-miracles-of-our-lady-on-a-guadalupe-pilgrimage-in-mexico/), [2] (https://www.denvercatholic.org/our-lady-of-guadalupe-the-miracle-that-changed-history)
-• The Tilma Image: When Juan Diego poured the roses from his cactus-fiber cloak, a life-sized, olive-skinned image of the Virgin was found imprinted on the material. [1] (https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe), [2] (https://thewaywardcatholic.com/2025/12/27/the-miracles-of-our-lady-of-guadalupe-explained/)
-• Preservation: The coarse fabric has defied normal decay, surviving for nearly 500 years in humid conditions without losing its vibrant colors. [1] (https://www.britannica.com/question/What-was-the-miracle-of-Our-Lady-of-Guadalupe), [2] (https://thewaywardcatholic.com/2025/12/27/the-miracles-of-our-lady-of-guadalupe-explained/)
-
-Historical & Cultural Impact
-
-• Mass Conversions: The event helped bridge indigenous and Spanish cultures, leading millions of Aztec people to embrace Catholicism. [1] (https://ewtn.co.uk/chpop-7-miracles-that-reveal-our-lady-of-guadalupes-powerful-intercession/), [2] (https://app.formed.org/app/videos/578780)
-• The Basilica: The original tilma is preserved today inside the Basilica of Our Lady of Guadalupe in Mexico City, one of the most-visited Catholic shrines in the world. [1] (https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe)
-• Feast Day: Celebrated annually on December 12. [1] (https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe)
 
 ---
 
-# Las Lajas miracle 
-
-> Michael O'Neill
-[Explore with the Miracle Hunter | Las Lajas, Colombia EWTN](https://www.youtube.com/watch?v=WGxPxgDJwj0)  
-
-[Marian Shrines of the World #4: Our Lady of Las Lajas franciscanfriars](https://www.youtube.com/watch?v=Qhm3r-u3d3g)  
-
-[Victory of Our Lady of Las Lajas Mother & Refuge of the End Times](https://www.youtube.com/watch?v=bzWZebuRJXk)  
-
-The Las Lajas miracle refers to an 18th-century Marian apparition and a mysterious rock-imprinted image of the Virgin Mary in southern Colombia. [1] (https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas), [2] (https://hozana.org/en/miracles-and-apparitions/marian-apparitions/las-lajas)
-
-The Story and Apparition
-
-• Location: Guáitara River canyon near Ipiales, Nariño, Colombia (close to the Ecuadorian border). [1] (https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas)
-• Year: 1754. [1] (https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas)
-• The Witness: An indigenous woman named María Mueses de Quiñones and her deaf-mute daughter, Rosa. [1] (https://catholicexchange.com/miraculous-image-lady-las-lajas/), [2] (https://aleteia.org/2026/02/23/have-you-seen-the-miraculous-image-of-our-lady-of-las-lajas/)
-• The Miracle of Speech: While sheltering from a storm in a canyon grotto, Rosa suddenly spoke for the first time, stating that a "beautiful woman" was calling her. [1] (https://americaneedsfatima.org/articles/our-lady-of-las-lajas-a-continuous-miracle), [2] (https://www.facebook.com/ParousiaMedia/videos/our-lady-of-las-lajas-the-miraculous-image-is-4-feet-into-the-rock-ourladyoflasl/638056602549885/)
-• The Resurrection: When Rosa later died from an illness, María brought her body back to the grotto to pray for intercession, and the child was miraculously restored to life. [1] (https://www.quora.com/What-is-the-miracle-of-our-lady-of-Las-Lajas-that-took-place-250-years-ago), [2] (https://americaneedsfatima.org/articles/our-lady-of-las-lajas-a-continuous-miracle)
-
-The Miraculous Image
-
-• Discovery: Villagers visiting the cave discovered a luminous, unpainted image of the Virgin Mary holding the Infant Jesus, flanked by Saint Dominic and Saint Francis of Assisi, imprinted directly into the stone wall. [1] (https://www.facebook.com/ParousiaMedia/videos/our-lady-of-las-lajas-the-miraculous-image-is-4-feet-into-the-rock-ourladyoflasl/638056602549885/), [2] (https://catholicexchange.com/miraculous-image-lady-las-lajas/)
-• Scientific Claims: Proponents and historical accounts state that core samples taken by geologists found no paint, dye, or artificial pigments on the surface, and that the natural coloration penetrates several feet deep into the rock. [1] (https://www.churchpop.com/the-spectacular-shrine-and-miraculous-image-of-our-lady-of-las-lajas/), [2] (https://americaneedsfatima.org/articles/our-lady-of-las-lajas-a-continuous-miracle)
-
-Sanctuary and Recognition
-
-• Church Approval: The local Catholic Church authorized devotion to Our Lady of Las Lajas in 1951, and Pope Pius XII granted a canonical crowning in 1952, followed by its elevation to a minor basilica in 1954. [1] (https://www.miraclehunter.com/marian_apparitions/approved_apparitions/guaitara/index.html), [2] (https://www.roman-catholic-saints.com/our-lady-of-las-lajas.html), [3] (https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas), [4] (https://americaneedsfatima.org/articles/our-lady-of-las-lajas-a-continuous-miracle)
-• The Basilica: A dramatic Neo-Gothic minor basilica was built over the canyon site between 1916 and 1949, spanning the river gorge via a 50-meter bridge. It remains a major South American pilgrimage destination. [1] (https://hozana.org/en/miracles-and-apparitions/marian-apparitions/las-lajas), [2] (https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas)
-
----
-
-# Ethan Muse
-
-[Ethan Muse Graduate Student Profile](https://philosophy.rutgers.edu/people/graduate-students/graduate-student-profile/1399-muse-ethan)  
-
-[Ethan Muse](https://substack.com/@ethanmuse)  
-
-[St. Pio of Pietrelcina Inaugurated by Miracles - Part 3 Ethan Muse](https://motivacredibilitatis.substack.com/p/st-pio-of-pietrelcina)  
-
-[This Miracle Should Convert Every Protestant with Ethan Muse - Cameron Riecker](https://www.youtube.com/watch?v=eQv_pJEIfzI)  
-
-[Why Ethan Muse Converted to Catholicism Capturing Catholicism](https://www.youtube.com/watch?v=bWv5Ghkb4jw&t=12s)  
-
-[If you saw that priest's video, watch this now. Capturing Catholicism](https://www.youtube.com/watch?v=wU0UxTV5rak)   
 
 ---
 
@@ -205,21 +85,6 @@ Sanctuary and Recognition
 
 ---
 
-## Sant Angelo Texas the rosary given to the indians
-
-In San Angelo, Texas, the "Lady in Blue"—Venerable Sor María de Ágreda, a Spanish Franciscan nun—reportedly appeared to the Jumano Native Americans in the 1620s through mystical bilocation. She instructed them in the Catholic faith and taught them to pray, leading them to request baptism from Franciscan priests. [1] (https://www.catholic.org/news/hf/faith/story.php?id=76029), [2] (https://texashighways.com/travel-news/in-san-angelo-a-celebration-remembers-the-mysterious-lady-in-blue-who-evangelized-to-jumanos/), [3] (https://aleteia.org/2017/08/15/the-bi-locating-nun-who-may-have-evangelized-america/), [4] (https://www.marfapublicradio.org/show/nature-notes/2019-08-15/the-lady-in-blue-a-mystical-encounter-in-west-texas-echoes-across-centuries-continents)
-
-The Legend of the Lady in Blue
-
-• The Vision: In the 1620s, Sor María de Ágreda (https://www.google.com/search?kgmid=%2Fm%2F070gvk&q=Sor+Mar%C3%ADa+de+%C3%81greda) claimed she was transported in spirit (bilocated) over 500 times from her cloistered convent in Ágreda, Spain, to the American Southwest. [1] (https://aleteia.org/2017/08/15/the-bi-locating-nun-who-may-have-evangelized-america/), [2] (https://www.catholic.org/news/hf/faith/story.php?id=76029)
-• The Jumano Delegation: In 1629, a delegation of Jumano Indians arrived at a mission in Isleta, New Mexico, carrying handmade crosses and asking for priests to visit their homeland near the Concho River in modern-day San Angelo, Texas. [1] (https://authentictexas.com/the-mysterious-lady-in-blue/), [2] (https://texashighways.com/travel-news/in-san-angelo-a-celebration-remembers-the-mysterious-lady-in-blue-who-evangelized-to-jumanos/), [3] (https://www.marfapublicradio.org/show/nature-notes/2019-08-15/the-lady-in-blue-a-mystical-encounter-in-west-texas-echoes-across-centuries-continents)
-• The Encounter: The Jumano told Spanish missionaries they had never seen European men before, but were taught the faith and given prayers by a young woman wearing a brilliant blue habit and cape. [1] (https://authentictexas.com/the-mysterious-lady-in-blue/), [2] (https://www.catholic.org/news/hf/faith/story.php?id=76029)
-• The Baptism: Franciscan friars traveled with the Jumanos to the San Angelo area and baptized roughly 2,000 Indigenous people who were already prepared in the faith. [1] (https://www.catholicworldreport.com/2017/09/14/did-this-spanish-nun-bi-locate-to-texas-vatican-aims-to-find-out/), [2] (https://authentictexas.com/the-mysterious-lady-in-blue/), [3] (https://www.marfapublicradio.org/show/nature-notes/2019-08-15/the-lady-in-blue-a-mystical-encounter-in-west-texas-echoes-across-centuries-continents)
-
-Investigation and Legacy
-
-• Sor María’s Account: When Franciscan investigator Alonso de Benavides traveled to Spain to check the story, he met Sor María. She accurately described the geography, plants, and people of West Texas and named the Jumano tribe. [1] (https://sanangelodiocese.org/lady-in-blue), [2] (https://www.marfapublicradio.org/show/nature-notes/2019-08-15/the-lady-in-blue-a-mystical-encounter-in-west-texas-echoes-across-centuries-continents)
-• Vatican Interest: The Catholic Church has studied her cause for canonization, and local historians and the Diocese of San Angelo continue to commemorate the historic encounter. [1] (https://epicpew.com/vatican-cecchin-apparitions-texas/), [2] (https://texashighways.com/travel-news/in-san-angelo-a-celebration-remembers-the-mysterious-lady-in-blue-who-evangelized-to-jumanos/), [3] (https://www.catholicworldreport.com/2017/09/14/did-this-spanish-nun-bi-locate-to-texas-vatican-aims-to-find-out/), [4] (https://sanangelodiocese.org/lady-in-blue)
 
 ---
 
@@ -406,5 +271,7 @@ Religious Foundations & Legacy
 # Scrupolosity
 
 [How to Overcome Scrupulosity | Fr Chad Ripperger Radio Immaculata](https://www.youtube.com/watch?v=YhlV3TiSXEo)  
+
+[Scrupulosity & St. Therese: CarmelCast Episode 80 ICS Publications](https://www.youtube.com/watch?v=UBLaZBhQ8eo)  
 
 ---

@@ -1,5 +1,7 @@
 # Exorcisms
 
+[In 1982 the Pope Performed an Exorcism Inside the Vatican — His Own Aide Wrote Down What He Said Parish 404](https://www.youtube.com/watch?v=ClnnwRrkZYM)   
+
 [Fr. Carlos Martins Explains Spiritual Warfare Cameron Riecker](https://www.youtube.com/watch?v=kzVvTclTwcI&t=1290s)   
 
 [LISTEN TO THE INTERNATIONAL HIT PODCAST The Real Case Files Of Exorcist Father Carlos Martins](https://www.exorcistfiles.tv/)  

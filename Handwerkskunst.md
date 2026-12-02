@@ -1,5 +1,9 @@
 # Handwerkskunst
 
+[How to make a hunting rifle | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=le_4_O5K4dY)   
+
+[How to build a motor plane | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=1cEnNKno048)   
+
 [How to Insulate a Roof with Natural Materials | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=FGqSNc5U2LY)   
 
 [How to build a bicycle | SWR Craftsmanship SWR Handwerkskunst](https://www.youtube.com/watch?v=ZUK7SKumutQ)  
@@ -42,6 +46,8 @@
 
 [@ARTEfernweh](https://www.youtube.com/@ARTEfernweh)  
 
+[Kintoa, ein Schwein wie kein anderes | 360° Reportage Reupload | ARTE Fernweh](https://www.youtube.com/watch?v=_vdTtpqo144)  
+
 [Sibirien: Die Eisstraße ins Polarmeer | GEO Reportage | ARTE Fernweh](https://www.youtube.com/watch?v=2ipxFUxma1k&t=2s)  
 
 [Zu Besuch in der Bretagne, Frankreich | Zu Tisch | ARTE Fernweh](https://www.youtube.com/watch?v=Xh0L1xzFj9A)   
@@ -53,7 +59,13 @@
 
 [Algorithmen: Schritt für Schritt zum Ziel | Impulse | ARTE ARTEde](https://www.youtube.com/watch?v=8diDjMNWi7A)  
 
+[Franz von Assisi - Der Grenzgänger | Doku HD | ARTE ARTEde](https://www.youtube.com/watch?v=scufuDUxxsM)
+
 [Mit Impfungen gegen schwarzen Hautkrebs | ARTE Re: Reupload ARTEde](https://www.youtube.com/watch?v=PiK_kmOh3b0&t=25s)  
+
+[Infinitesimal - auf zum Allerkleinsten | Mathewelten Reupload | ARTE ARTEde](https://www.youtube.com/watch?v=vhLbOuKBEI4)   
+
+[Strömungsmechanik: Alles im Fluss! | Impulse | ARTE ARTEde](https://www.youtube.com/watch?v=yzQjCFdbRTc)  
 
 [Workuta - Russlands vergessene Stadt in der Arktis | ARTE Re: ARTEde](https://www.youtube.com/watch?v=49FUufuEQeg)   
 

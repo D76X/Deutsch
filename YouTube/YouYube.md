@@ -13,6 +13,18 @@
 ### Wortschatz
 
 
+> anpassen
+> einem Trailer-Video einstellen
+Wir können es auf dem Anpassen einstellen, ob wir ein bestimmtes Video zu einem Trailer-Video machen wollen.
+
+> Der nächste Schritt
+> sich auf einem Konto anmelden
+Der nächste Schritt wird, dass du dich auf deinem Google-Profil anmeldest.
+
+> Die Grundvoraussetzung für etwas sein
+> ein Google-Profil haben
+Die Grundvoraussetzung für einen eigenen YouTube-Kanal ist immer, ein Google-Konto zu haben oder zu erstelle. 
+
 [überspringen](https://www.collinsdictionary.com/dictionary/german-english/%C3%BCberspringen)
 > einen Schritt überspringen
 Als dieser Schritt optional ist, kann man ihn natürlich überspringen.

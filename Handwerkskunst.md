@@ -46,11 +46,16 @@
 
 [@ARTEfernweh](https://www.youtube.com/@ARTEfernweh)  
 
-[Kintoa, ein Schwein wie kein anderes | 360° Reportage Reupload | ARTE Fernweh](https://www.youtube.com/watch?v=_vdTtpqo144)  
+[Elsass: Flammkuchen | Küchen der Welt | ARTE Fernweh](https://www.youtube.com/watch?v=GGhL5Uo_O4M)  
+
+[Auvergne: Aligot | Küchen der Welt | ARTE Fernweh](https://www.youtube.com/watch?v=XUq9Kn408P4)  
+
+[Zu Besuch in der Bretagne, Frankreich | Zu Tisch | ARTE Fernweh](https://www.youtube.com/watch?v=Xh0L1xzFj9A)   
 
 [Sibirien: Die Eisstraße ins Polarmeer | GEO Reportage | ARTE Fernweh](https://www.youtube.com/watch?v=2ipxFUxma1k&t=2s)  
 
-[Zu Besuch in der Bretagne, Frankreich | Zu Tisch | ARTE Fernweh](https://www.youtube.com/watch?v=Xh0L1xzFj9A)   
+
+[Kintoa, ein Schwein wie kein anderes | 360° Reportage Reupload | ARTE Fernweh](https://www.youtube.com/watch?v=_vdTtpqo144)  
 
 ---
 

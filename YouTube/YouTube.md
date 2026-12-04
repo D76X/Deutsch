@@ -13,6 +13,11 @@
 ### Wortschatz
 
 
+[abbonieren](https://www.collinsdictionary.com/dictionary/german-english/abonnieren)  
+das [Abbonament](https://www.collinsdictionary.com/dictionary/german-english/abonnement)  
+> auf einem Kanal abbonieren
+> Ein Abbonament auf einem Kanal haben / bezihen [=sich beschaffen]
+
 > anpassen
 > einem Trailer-Video einstellen
 Wir können es auf dem Anpassen einstellen, ob wir ein bestimmtes Video zu einem Trailer-Video machen wollen.

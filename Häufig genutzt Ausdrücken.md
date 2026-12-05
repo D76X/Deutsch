@@ -1,5 +1,12 @@
 # Häufig genutzt Ausdrücken
 
+> Es schadet nicht, das zu machen.
+
+Warum das so ist, weiß ich ganz nicht, es ist völlig unintuitiv, aber 
+letztendlich schadet es nicht, das so zu machen.
+
+---
+
 die [Betrachtung](collinsdictionary.com/dictionary/german-english/betrachtung)
 > bei näherer Betrachtung
 Bei näherer Betrachtung wird man einige Fehler finden.

@@ -1,3 +1,7 @@
+# YouTube
+
+---
+
 # So geht YouTube (Erfolg auf YouTube)
 
 [So geht YouTube](https://www.youtube.com/@SogehtYouTube/playlists)
@@ -12,6 +16,18 @@
 
 ### Wortschatz
 
+
+> der Kanal
+Es gibt eine Einstellung, mit der man wählt, welche Währung der Kanal nutzen wird.
+
+> Es schadet nicht, das zu machen.
+> unintuitiv
+Warum das so ist, weiß ich ganz nicht, es ist völlig unintuitiv, aber 
+letztendlich schadet es nicht, das so zu machen.
+
+> Die Möglichkeit haben, etwas zu tun.
+> anzeigen (= mitteilen, Reklame machen, bekannt geben) > einzeigen
+Man hat die Möglichkeit, eine öffentliche E-Mail-Adresse für den Kanal aufzuzeigen.
 
 [abbonieren](https://www.collinsdictionary.com/dictionary/german-english/abonnieren)  
 das [Abbonament](https://www.collinsdictionary.com/dictionary/german-english/abonnement)  

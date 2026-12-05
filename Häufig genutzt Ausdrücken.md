@@ -52,9 +52,11 @@ Er wollte es nicht bezahlen, aber er hat es später getan, nur weil **wir ihm de
 
 ---
 
-der [Förderungssatz]
 [zu guter Letzt](https://www.collinsdictionary.com/dictionary/german-english/letzt): die Letzt
 > [Last but not least]
+> „Ganz zum Schluss“, „schließlich“ oder „abschließend“ 
+
+der [Förderungssatz]
 **Zu guter Letzt** kommen wir zu dem Thema Renovierung, wo man entsprechend die Maßnahmen, die untergenommen werden, unterschiedliche Förderungsätze sieht.
 
 ---

@@ -16,9 +16,54 @@
 
 ### Wortschatz
 
+der [Gedanke](https://www.collinsdictionary.com/dictionary/german-english/gedanke)
+> sich über etwas Gedanken machen
+> der Gedanke an etwas; da kam mir ein Gedanke
+> auf einen Gedanke kommen
+> mehr Aufrufe bekommen
+> Gendanken machen
+
+Man soll über sich Gendanken  machen
+
+> die Hauptzielgruppe
+> ein Kästchen ankreuzen
+der [Fall](https://www.collinsdictionary.com/dictionary/german-english/fall)
+> Wenn der Fall ist = in diesem Fall
+
+Man muss ein Kästchen ankreuzen, wenn die Hauptzielgruppe des Kanals 
+Kinder unter 14 Jahren ist. Es gibt doch spezielle Regeln, die 
+angewendet werden, wenn dies der Fall wird.
+
+> am besten 
+[bestens](https://www.collinsdictionary.com/dictionary/german-english/bestens)
+>bestens (= sehr gut) (= herzlich)
+> über die Suche
+
+Die Einstellung besteht darin, dass man einige Wörter und Begriffe angibt, die den Kanal
+am besten breschreiben. Sie werden als Schlüsselwörter funktionieren, damit Benutzer über
+die YouTube-Suche den Kanal finden können.  
+
+
+[beinflussen](https://www.collinsdictionary.com/dictionary/german-english/beeinflussen)
+> jdn günstig / nachhaltig / leicht / schwer / bewusst beeinflussen
+> der Einfluss
+> unter dem Einfluss von jdm/etw
+> Einfluss haben / nehmen
+> darauf habe ich keinen Einfluss
+
+Eine der Einstellungen ist sehr wichtig, weil sie es beeinflußt, wie dein Kanal findig wird.
+
+> der Wohnsitz
+Der Wohnsitz des Kanals bestimmt nur die Währung der Einnahme, 
+die man bekommt, wenn er Geld verdient.
 
 > der Kanal
 Es gibt eine Einstellung, mit der man wählt, welche Währung der Kanal nutzen wird.
+
+Man wird auf diesem Reiter auch den Wohnsitz des Kanals auswählen, 
+der keinen Einfluss darauf hat, welche Sprache der Kanal ist oder 
+wovon ihn ausgespielt wird, stattdessen bestimmt diese 
+Wohnsitzeinstellung nur, welche Währung die Einnahme des Kanals sein wird.
 
 > Es schadet nicht, das zu machen.
 > unintuitiv

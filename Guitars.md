@@ -1,0 +1,11 @@
+
+
+[](https://www.amazon.it/Enya-XMARI-intelligente-registrazione-amplificatore/dp/B0G3PS1N34/ref=sr_1_3_sspa?crid=3FS2R0G60CBI8&dib=eyJ2IjoiMSJ9.UMqmiX8G8bA4VyILaHQ1Je4CQqc1zmHXgsTgimN63bTJWaTyL-x1QZuuJ5WR32qfDfNqSGBu4DmrNNHoadIJvgXptQ3HDUDCCms2H6uQtcw3MybNCfUS9k9qbhjBINkxYXEk-lZfW0YWbnsjIxOktg7faubV2WKheDgD1WHe2fnktLln3kWHDc5nnUykSIThOMgcVq7R-qjYn4oqFebY5wFf3fZWOG0uIS2XceTk1QvsGS4Fj46R9c8dfy1iIFr4H7AtgskrF2T23kaV2L0MKM3W5k-b5D-vI7RPkQxR02s.1EX7bUfQrp3yxBDUdAvFmnHkk9lhoI7IJvFNHIfac3Q&dib_tag=se&keywords=chitarra%2Belettrica&qid=1796726671&sprefix=CHITARRA%2Caps%2C145&sr=8-3-spons&ufe=app_do%3Aamzn1.fos.fca66a76-6518-40f2-959f-2dca30e9c5d1&aref=FRp0PjVUTF&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)  
+
+---
+
+# Donner-DSC-128
+
+[Donner-DSC-128](https://www.amazon.it/Donner-DSC-128-Bianco-Chitarra-Elettrica/dp/B0FNRBZKN4/ref=cm_cr_arp_d_product_top?ie=UTF8&th=1)
+
+[Donner DLP 124B](https://www.youtube.com/watch?v=90q8iOMYtN0)  

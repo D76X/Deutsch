@@ -16,8 +16,33 @@
 
 ### Wortschatz
 
+> etw im Hinterkopf haben/behalten 
+> pro Jahr
+> YouTube-Kanäle mit einer Telefonnummer legen
+der [Hinterkopf](https://www.collinsdictionary.com/dictionary/german-english/hinterkopf)  
 
+Es ist ganz wichtig, im Hinterkopf zu behalten, dass eine Telefonummer 
+nur zwei Kanäle pro Jahr bestätigen kann. Deshalb kann man nicht zu viele 
+YouTube-Kanäle mit einer einzigen Telefonnummer legen.
 
+> das Konto entfernen
+> das Konto verwalten oder löschen
+> die Option ausstellen (= ausschalten) 
+> eine Playlist erstellen
+die [SMS](https://www.collinsdictionary.com/dictionary/german-english/sms)
+> per SMS
+
+Man wird eine SMS zugeschickt bekommen, wenn man seine Telefonnummer bestätigt.
+Die Betätigung des Kontos und dessen Telefonnummer wird per SMS geschehen.
+
+[freischalten](https://www.collinsdictionary.com/dictionary/german-english/freischalten)  
+> freischalten [=unlock]
+> freigeschaltet werden
+> die Telefonnummer bestätigen
+> Die erste Sache hier
+
+Die zweite Stufe der Einstellungsverfahren kann nun freigeschaltet werden. 
+Die erste Sache hier wird die Telefonnummer bestätigen.
 
 die [Branche](https://www.collinsdictionary.com/dictionary/german-english/branche)  
 > die Branchen

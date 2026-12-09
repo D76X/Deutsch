@@ -1,6 +1,14 @@
 
 
-[](https://www.amazon.it/Enya-XMARI-intelligente-registrazione-amplificatore/dp/B0G3PS1N34/ref=sr_1_3_sspa?crid=3FS2R0G60CBI8&dib=eyJ2IjoiMSJ9.UMqmiX8G8bA4VyILaHQ1Je4CQqc1zmHXgsTgimN63bTJWaTyL-x1QZuuJ5WR32qfDfNqSGBu4DmrNNHoadIJvgXptQ3HDUDCCms2H6uQtcw3MybNCfUS9k9qbhjBINkxYXEk-lZfW0YWbnsjIxOktg7faubV2WKheDgD1WHe2fnktLln3kWHDc5nnUykSIThOMgcVq7R-qjYn4oqFebY5wFf3fZWOG0uIS2XceTk1QvsGS4Fj46R9c8dfy1iIFr4H7AtgskrF2T23kaV2L0MKM3W5k-b5D-vI7RPkQxR02s.1EX7bUfQrp3yxBDUdAvFmnHkk9lhoI7IJvFNHIfac3Q&dib_tag=se&keywords=chitarra%2Belettrica&qid=1796726671&sprefix=CHITARRA%2Caps%2C145&sr=8-3-spons&ufe=app_do%3Aamzn1.fos.fca66a76-6518-40f2-959f-2dca30e9c5d1&aref=FRp0PjVUTF&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)  
+[ENYA XMARI - Set chitarra elettrica intelligente (Nero, Kit chitarra)](https://www.amazon.it/Enya-XMARI-intelligente-registrazione-amplificatore/dp/B0G3PS1N34/ref=sr_1_3_sspa?crid=3FS2R0G60CBI8&dib=eyJ2IjoiMSJ9.UMqmiX8G8bA4VyILaHQ1Je4CQqc1zmHXgsTgimN63bTJWaTyL-x1QZuuJ5WR32qfDfNqSGBu4DmrNNHoadIJvgXptQ3HDUDCCms2H6uQtcw3MybNCfUS9k9qbhjBINkxYXEk-lZfW0YWbnsjIxOktg7faubV2WKheDgD1WHe2fnktLln3kWHDc5nnUykSIThOMgcVq7R-qjYn4oqFebY5wFf3fZWOG0uIS2XceTk1QvsGS4Fj46R9c8dfy1iIFr4H7AtgskrF2T23kaV2L0MKM3W5k-b5D-vI7RPkQxR02s.1EX7bUfQrp3yxBDUdAvFmnHkk9lhoI7IJvFNHIfac3Q&dib_tag=se&keywords=chitarra%2Belettrica&qid=1796726671&sprefix=CHITARRA%2Caps%2C145&sr=8-3-spons&ufe=app_do%3Aamzn1.fos.fca66a76-6518-40f2-959f-2dca30e9c5d1&aref=FRp0PjVUTF&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)  
+
+[The XMARI Smart Guitar by Enya Music | Full Demo and Review Hank Coffey](https://www.youtube.com/watch?v=glOvwyoFoL0)  
+
+[A Beginner's DREAM Guitar | Enya XMARI PAX](https://www.youtube.com/watch?v=_SiZnc_uxvU)  
+
+[16 Tones In One Guitar? Enya Xmari Hands-On Kevin Zugschwert](https://www.youtube.com/watch?v=KgAWfEvpbU4)  
+
+[A Guitar with Built-in Effects and Amp Models for Just Under $300?! Enya XMari Aaron Short Music](https://www.youtube.com/watch?v=JsALnWsTWsE)  
 
 ---
 

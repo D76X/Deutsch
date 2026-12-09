@@ -16,14 +16,37 @@
 
 ### Wortschatz
 
+
+
+
+die [Branche](https://www.collinsdictionary.com/dictionary/german-english/branche)  
+> die Branchen
+das [Fach](https://www.collinsdictionary.com/dictionary/german-english/fach)  
+> die Fächer
+das [Gewerbe](https://www.collinsdictionary.com/dictionary/german-english/gewerbe)  
+> die Gewerbe
+das [Unternehme](https://www.collinsdictionary.com/dictionary/german-english/unternehmen)  
+> die Unternehmen 
+> unternehmen (durchführen)
+> etwas/nichts gegen jdn/etw unternehmen' Schritte unternehmen 
+
+Es gibt gewisse Branchen und Unternehmen, die keine Werbung aus rechtlichen
+Gründen machen müssen. Sie werden diese Einstellung ausschalten können.
+
 der [Gedanke](https://www.collinsdictionary.com/dictionary/german-english/gedanke)
 > sich über etwas Gedanken machen
 > der Gedanke an etwas; da kam mir ein Gedanke
 > auf einen Gedanke kommen
 > mehr Aufrufe bekommen
-> Gendanken machen
+> Gedanken machen
+die [Werbung](https://www.collinsdictionary.com/dictionary/german-english/werbung)
+> Werbung für etw machen 
+> ausschalten [disable. switch off]
 
-Man soll über sich Gendanken  machen
+Man soll sich Gedanken machen, ob dem Benutzer Werbung gezeigt werden soll
+oder nicht. Die Werbung auf dem Kanal ist, wie man Geld verdient, aber es 
+könnte einige Fälle geben, wenn man keine Werbung zeigen will oder kann.  
+Es gibt beispielsweise Kanäle, die Werbung aus rechtlichen Gründen ausschalten mmüssen.
 
 > die Hauptzielgruppe
 > ein Kästchen ankreuzen

@@ -1,5 +1,27 @@
 # Häufig genutzt Ausdrücken
 
+---
+
+> der Haken
+> Haken und Öse [hook and eye]
+> Ein Stück Kleidung mit Haken und Ösen nach vorn befestigen
+> den Haken setzen
+> ungewünscht
+
+Man soll auf diesem Reiter den Haken setzen, wenn diese Einstellung
+unnotig oder ungewünscht ist.
+
+> die Sache ist ganz ohne Haken und Ösen
+> die Sache hat einen Haken
+
+> einen Haken schlagen [= plötzlicher Richtungswechsel] 
+> [to take a (sharp) turn]
+
+Die politische Richtung der Kandidatin von dieser Partei
+scheint einen Haken geschlagen zu haben aus.
+
+---
+
 > Es schadet nicht, das zu machen.
 
 Warum das so ist, weiß ich ganz nicht, es ist völlig unintuitiv, aber 

@@ -16,6 +16,23 @@
 
 ### Wortschatz
 
+> interessenbezogen
+> nach den Interessen der Zuschauer (anpassen / leiten)
+> etwas jemandem anpassen
+
+Dieser Haken bestimmt, ob interessenbezogene Werbung laufen wird.
+Man soll diesen Haken anlassen, wenn die Werbung nach den Interessen 
+der Zuschauer angepasst werden soll.
+
+> der Haken
+> Haken und Öse [hook and eye]
+> Ein Stück Kleidung mit Haken und Ösen nach vorn befestigen
+> den Haken setzen
+> ungewünscht
+
+Man soll auf diesem Reiter den Haken setzen, wenn diese Einstellung
+unnotig oder ungewünscht ist.
+
 > etw im Hinterkopf haben/behalten 
 > pro Jahr
 > YouTube-Kanäle mit einer Telefonnummer legen

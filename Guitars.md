@@ -12,8 +12,23 @@
 
 ---
 
+# Enya NOVA
+
+[The Enya NOVA GO SONIC Guitar | No Amps Needed Hank Coffey](https://www.youtube.com/watch?v=5vg2RhJdKd0)
+
+---
+
+# Benton Sc-200 Bk Mini
+
+[Harley Benton SC-200 (Cheapest Les Paul I've Tried) Elmo Karjalainen](https://www.youtube.com/watch?v=dbzJhtSz_8w)
+
+---
+
 # Donner-DSC-128
 
 [Donner-DSC-128](https://www.amazon.it/Donner-DSC-128-Bianco-Chitarra-Elettrica/dp/B0FNRBZKN4/ref=cm_cr_arp_d_product_top?ie=UTF8&th=1)
 
 [Donner DLP 124B](https://www.youtube.com/watch?v=90q8iOMYtN0)  
+
+---
+

@@ -16,6 +16,8 @@
 
 ### Wortschatz
 
+> 
+
 > interessenbezogen
 > nach den Interessen der Zuschauer (anpassen / leiten)
 > etwas jemandem anpassen
@@ -42,15 +44,29 @@ Es ist ganz wichtig, im Hinterkopf zu behalten, dass eine Telefonummer
 nur zwei Kanäle pro Jahr bestätigen kann. Deshalb kann man nicht zu viele 
 YouTube-Kanäle mit einer einzigen Telefonnummer legen.
 
+> eine Videoüberprüfung machen
+> die Ausweiskontrolle
+> das Dokument
+> das Ausweisdokument
+
+Man wird eingeladen, ein Ausweisdokument hochzuladen, um eine Videoüberprüfung zu machen.
+
+> der Bestätigungscode
 > das Konto entfernen
 > das Konto verwalten oder löschen
 > die Option ausstellen (= ausschalten) 
 > eine Playlist erstellen
 die [SMS](https://www.collinsdictionary.com/dictionary/german-english/sms)
 > per SMS
+> per Sprachnachricht
+> auf der Mailbox
+
+Der Bestätigungscode wird immer auf deine registrierte Telefonnummer geschickt.
 
 Man wird eine SMS zugeschickt bekommen, wenn man seine Telefonnummer bestätigt.
 Die Betätigung des Kontos und dessen Telefonnummer wird per SMS geschehen.
+
+Es gibt einige Sprachnachrichten auf der Mailbox.
 
 [freischalten](https://www.collinsdictionary.com/dictionary/german-english/freischalten)  
 > freischalten [=unlock]

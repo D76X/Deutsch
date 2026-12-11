@@ -16,15 +16,32 @@
 
 ### Wortschatz
 
-> 
+
+
+[schimpfen](https://www.collinsdictionary.com/dictionary/german-english/schimpfen)
+> das Schimpfwort
+> (1= sich beklagen) to moan, to grumble, to bitch (inf); (2= fluchen) to swear
+> (3= ausschimpfen) to tell off, to scold
+> der Benutzer > die Benutzern
+> potenzielle unangemessene Wörter
+
+Man wird hier diesen Haken setzen, wenn Schimpfwörter ausgeblendet werden sollen
+und nicht zu den Benutzern gezeigt. 
+
+Diese Einstellung bestimmt, ob potenzielle unangemessene Wörter zu den 
+Benutzern angezeigt werden sollen oder nicht.
 
 > interessenbezogen
 > nach den Interessen der Zuschauer (anpassen / leiten)
 > etwas jemandem anpassen
+> auf Basis von etwas
 
 Dieser Haken bestimmt, ob interessenbezogene Werbung laufen wird.
 Man soll diesen Haken anlassen, wenn die Werbung nach den Interessen 
 der Zuschauer angepasst werden soll.
+
+Diese Einstellung bestimmt, was für eine Werbung vor deinem Video laufen soll. 
+Wenn dieser Haken gesetzt wird, wird die Werbung auf Basis von den Benutzerdaten bestimmt.
 
 > der Haken
 > Haken und Öse [hook and eye]

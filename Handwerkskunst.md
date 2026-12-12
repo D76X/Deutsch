@@ -48,6 +48,10 @@
 
 [@ARTEfernweh](https://www.youtube.com/@ARTEfernweh)  
 
+[Sibirien: Die Eisschneider von Jakutsk | GEO Reportage Reupload | ARTE Fernweh](https://www.youtube.com/watch?v=anzGE0bOoR8)  
+
+[New York City: Arbeiten am Abgrund | 360° Reportage | ARTE Fernweh](https://www.youtube.com/watch?v=F-F8tB-3LJo)  
+
 [Elsass: Flammkuchen | Küchen der Welt | ARTE Fernweh](https://www.youtube.com/watch?v=GGhL5Uo_O4M)  
 
 [Auvergne: Aligot | Küchen der Welt | ARTE Fernweh](https://www.youtube.com/watch?v=XUq9Kn408P4)  

@@ -1,4 +1,10 @@
 
+# Cyber G Smart Guitar
+
+[The Cyber G Smart Guitar with Strings Module! By Enya Music Hank Coffey](https://www.youtube.com/watch?v=W7ISMgsVFrE)
+
+---
+
 # Ukulele
 
 [Cascha Concert Ukulele Premium Mah LH](https://www.thomann.it/cascha_concert_ukulele_premium_mah_lh.htm?glp=1&gad_source=1&gad_campaignid=1701033784&gbraid=0AAAAADuDMCWISISrmPJO9BqZU4uk8-yI6&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_CsznFSlAczQcna0QaZcO7yJZeYrkKEXk16S4NdqHOeHTb-4JfNzKRoC70IQAvD_BwE)

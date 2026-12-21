@@ -2,6 +2,14 @@
 
 ---
 
+> ein paar Worte [verlieren](https://www.collinsdictionary.com/dictionary/german-english/verlieren)
+[missverstehen](https://www.collinsdictionary.com/dictionary/german-english/missverstehen)  
+
+Ich möchte hier mal ein paar Worte verlieren, weil es sehr wichtig ist, 
+dass dieser Begriff nicht missverstanden werden darf.
+
+---
+
 > der Haken
 > Haken und Öse [hook and eye]
 > Ein Stück Kleidung mit Haken und Ösen nach vorn befestigen

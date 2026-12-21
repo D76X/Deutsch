@@ -48,6 +48,10 @@
 
 [@ARTEfernweh](https://www.youtube.com/@ARTEfernweh)  
 
+[Südtirol auf dem Trockenen? | ARTE Re: ARTEde](https://www.youtube.com/watch?v=AF2DA_Mb4zY)  
+
+[Alles über Austern | Zu Tisch mit Lucie - Kitchen Hacks Reupload | ARTE Fernweh](https://www.youtube.com/watch?v=e8hxFwnw4Is)  
+
 [Sibirien: Die Eisschneider von Jakutsk | GEO Reportage Reupload | ARTE Fernweh](https://www.youtube.com/watch?v=anzGE0bOoR8)  
 
 [New York City: Arbeiten am Abgrund | 360° Reportage | ARTE Fernweh](https://www.youtube.com/watch?v=F-F8tB-3LJo)  

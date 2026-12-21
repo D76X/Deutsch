@@ -16,7 +16,12 @@
 
 ### Wortschatz
 
-
+[prominent](https://www.collinsdictionary.com/dictionary/german-english/prominent)
+> prominent angezeigt
+> ein paar Worte [verlieren](https://www.collinsdictionary.com/dictionary/german-english/verlieren)
+> darf ich an dieser Stelle einfügen, dass …
+Eine Beschreibung für unseren Kanal einfügen.
+Die Beschreibung 
 
 [schimpfen](https://www.collinsdictionary.com/dictionary/german-english/schimpfen)
 > das Schimpfwort

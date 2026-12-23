@@ -93,3 +93,11 @@
 [Hausmannskost aus Bienes Schlemmergrill bei Lübeck | Die Nordreportage | NDR Doku - Imbiss im sieben quadratmeter](https://www.youtube.com/watch?v=R-LCD27vKlk)  
 
 ---
+
+# SWR Doku
+
+[SWR Doku](https://www.youtube.com/@SWRDoku)  
+
+[Wolf ohne Scheu: Was passiert, wenn Raubtiere Menschen verfolgen? | SWR Doku](https://www.youtube.com/watch?v=6O7AUraZ-CA)  
+
+---

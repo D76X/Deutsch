@@ -12,9 +12,49 @@
 
 ---
 
-## 01. [YouTube-Kanal erstellen und einrichten: Die komplette Anleitung (2024) So geht YouTube](https://www.youtube.com/watch?v=rnCArBTP_kY&list=PLipJz-fzcvQWvaB4EijQke4t3iLBtmm6Q&index=1&t=1s)  
+## 02 [YouTube Kanalbild/Kanalbanner erstellen, das Abonnenten bringt (Anleitung mit Vorlage) So geht YouTube](https://www.youtube.com/watch?v=ljppHwQfCYk&t=444s)  
+
+## 01 [YouTube-Kanal erstellen und einrichten: Die komplette Anleitung (2024) So geht YouTube](https://www.youtube.com/watch?v=rnCArBTP_kY&list=PLipJz-fzcvQWvaB4EijQke4t3iLBtmm6Q&index=1&t=1s)  
+
+---
 
 ### Wortschatz
+
+[doppeln](https://www.collinsdictionary.com/dictionary/german-english/doppeln)
+[verdoppeln](https://www.collinsdictionary.com/dictionary/german-english/verdoppeln)
+die [Verdopplung](https://www.collinsdictionary.com/dictionary/german-english/verdoppelung)
+> Verdopplung = Verdopp(e)lung
+
+Man sollte nicht den Banner nutzen, um Informationen zu wiederholen, 
+die es noch irgendwo anders am Kanal gibt.
+Der Banner soll die Verdopplung von Informationen vermeiden.
+
+> Informationen kommunizieren
+> anstatt = statt
+
+Es ist immer besser, nur ein paar wichtige Informationen zu kommunizieren, 
+anstatt zu viel zusammenzueinpacken.
+
+> entscheidend
+> der entscheidende Faktor > die Faktoren
+> der Erfolg
+> Klarheit schaffen
+> der Banner für den Kanal 
+> das Thema > das Hauptthema
+> das Thema wahrnehmen
+> Was geht es? =  Worum geht es?
+[hineinstopfen](https://www.collinsdictionary.com/dictionary/german-english/hineinstopfen)
+> stopfen > einstopfen
+> einpacken
+> viele Informationen hineinstopfen = eine Menge Informationen hineinpacken
+> zusammengestopft ausshenen
+> ignorierbar
+
+Einer den entscheidenden Faktoren für den Erfolg deines Kanals wird immer, Klarheit zu schaffen.
+Ein passender Banner gehört zu solchem Ziel.
+Der Banner für den Kanal soll immer informativ sein und er soll sehr schnell was sagen, was das Hauptthema des Kanals geht?
+Ein überfüllter Banner ist nicht passend, weil Zuschauer nicht schnell das Hauptthema wahrnehmen können.
+Es gibt einfach zu viele Informationen und alles sieht zusammengestopft aus.
 
 [prominent](https://www.collinsdictionary.com/dictionary/german-english/prominent)
 > prominent angezeigt

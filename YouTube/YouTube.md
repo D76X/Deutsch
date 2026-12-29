@@ -12,6 +12,8 @@
 
 ---
 
+[Das beste Videoschnittprogramm 2026 für YouTube! (Windows & Mac | Kostenlos & Profi) So geht YouTube](https://www.youtube.com/watch?v=IEOXf7IxgTA)
+
 ## 02 [YouTube Kanalbild/Kanalbanner erstellen, das Abonnenten bringt (Anleitung mit Vorlage) So geht YouTube](https://www.youtube.com/watch?v=ljppHwQfCYk&t=444s)  
 
 ## 01 [YouTube-Kanal erstellen und einrichten: Die komplette Anleitung (2024) So geht YouTube](https://www.youtube.com/watch?v=rnCArBTP_kY&list=PLipJz-fzcvQWvaB4EijQke4t3iLBtmm6Q&index=1&t=1s)  

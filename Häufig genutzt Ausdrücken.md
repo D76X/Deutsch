@@ -1,5 +1,19 @@
 # Häufig genutzt Ausdrücken
 
+
+[fündig](https://www.collinsdictionary.com/dictionary/german-english/f%C3%BCndig)
+> fündig werden [=to make a strike, to strike it lucky]
+
+[Das beste Videoschnittprogramm 2026 für YouTube! (Windows & Mac | Kostenlos & Profi) So geht YouTube](https://www.youtube.com/watch?v=IEOXf7IxgTA)
+
+Mit diesem Video wird jedem, der Informationen über Videoschnittprogrammen sucht, fündig werden.
+
+---
+
+[hinzukommen](https://www.collinsdictionary.com/dictionary/german-english/hinzukommen)
+> hinzukommende Hitze und Lärm entfernen oder einzudämmen
+> Es kommt noch hinzu, dass … [=furthermore,]
+
 ---
 
 > ein paar Worte [verlieren](https://www.collinsdictionary.com/dictionary/german-english/verlieren)

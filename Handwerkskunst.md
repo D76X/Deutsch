@@ -101,3 +101,13 @@
 [Wolf ohne Scheu: Was passiert, wenn Raubtiere Menschen verfolgen? | SWR Doku](https://www.youtube.com/watch?v=6O7AUraZ-CA)  
 
 ---
+
+# Dokus
+
+[Leben in Nordkorea: Der Alltag im geheimsten Land der Welt | Doku DOKU ÜBER](https://www.youtube.com/watch?v=QHLgiD2H-yk&t=699s)    
+
+> lebendig halten
+
+[Beide Arme und Unterschenkel verloren: Beyzas Leben mit vier Prothesen I einfach Mensch bei 37 Grad](https://www.youtube.com/watch?v=eQ3emZy3qyQ&t=1s)
+
+---

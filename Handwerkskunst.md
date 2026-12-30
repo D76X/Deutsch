@@ -100,6 +100,8 @@
 
 [Wolf ohne Scheu: Was passiert, wenn Raubtiere Menschen verfolgen? | SWR Doku](https://www.youtube.com/watch?v=6O7AUraZ-CA)  
 
+[Unzerstörbar? Wie sich ein Weltkriegsbunker gegen den Abriss wehrt | SWR Doku SWR Doku](https://www.youtube.com/watch?v=R0sQJ5VtgRg)   
+
 ---
 
 # Dokus
@@ -109,5 +111,7 @@
 > lebendig halten
 
 [Beide Arme und Unterschenkel verloren: Beyzas Leben mit vier Prothesen I einfach Mensch bei 37 Grad](https://www.youtube.com/watch?v=eQ3emZy3qyQ&t=1s)
+
+[SPEZIALTAUCHER UNTER DRUCK: 90 % ohne Sicht – Zwischen Unterwasserschweißen & Rettung | WELT DOKU WELT Doku and WELT](https://www.youtube.com/watch?v=DrRn4hjR00o)  
 
 ---

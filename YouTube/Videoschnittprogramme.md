@@ -2,6 +2,10 @@
 
 [Das beste Videoschnittprogramm 2026 für YouTube! (Windows & Mac | Kostenlos & Profi) So geht YouTube](https://www.youtube.com/watch?v=IEOXf7IxgTA)
 
+> Du wirst schnell auf eine Grenze stößen.
+> Du kannst das Werkzeug schnell über die Taste umschalten.
+> Einige von diesen Softwareprodukten sind nicht direkt mit einem Mac kompatibel.
+
 ---
 
 # CapCut

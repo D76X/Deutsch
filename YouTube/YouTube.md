@@ -10,6 +10,8 @@
 
 # [Erste Schritt auf YouTube - PLaylist](https://www.youtube.com/playlist?list=PLipJz-fzcvQWvaB4EijQke4t3iLBtmm6Q)
 
+# [Das richtige Equipment für deinen YouTube-Kanal by So geht YouTube](https://www.youtube.com/playlist?list=PLipJz-fzcvQV_F-Yw2MV3rIPHlhBmYLdb)  
+
 ---
 
 [Das beste Videoschnittprogramm 2026 für YouTube! (Windows & Mac | Kostenlos & Profi) So geht YouTube](https://www.youtube.com/watch?v=IEOXf7IxgTA)

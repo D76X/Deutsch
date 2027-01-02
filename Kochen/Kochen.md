@@ -1,5 +1,65 @@
 # Kochen
 
+
+# [Peperonata con cipollotti e salsa](https://share.google/aimode/LnmpGpEr4L7VTwvjk)  
+
+Puoi preparare una peperonata con cipollotti e salsa in circa 40–45 minuti (per 4 persone) usando la base della ricetta tradizionale di peperonata su GialloZafferano, sostituendo la cipolla classica con i cipollotti per un gusto più dolce e delicato. [1] (https://ricette.giallozafferano.it/Peperonata.html?googsrc=ai-uk)
+
+Ingredienti
+
+• Peperoni (rossi, gialli o verdi): 800 g – 1 kg
+• Cipollotti freschi: 250–300 g (parte bianca + parte verde tenera)
+• Salsa di pomodoro / passata (o pelati schiacciati): 300–400 g
+• Aglio: 1–2 spicchi
+• Olio extravergine d'oliva: 3–4 cucchiai
+• Basilico fresco: qualche foglia
+• Sale e pepe nero: q.b. (facoltativo: 1 cucchiaino di zucchero o un goccio d'aceto per bilanciare l'acidità) [1] (https://www.soniaperonaci.it/peperonata/?googsrc=ai-uk), [2] (https://www.facebook.com/cucinafunzionale/videos/peperonata-con-cipolle-e-pomodoro-ricetta-qui-%EF%B8%8F-ingredienti1kg-peperoni100g-cipo/4329166857350875/?googsrc=ai-uk), [3] (https://ricette.giallozafferano.it/Peperonata.html?googsrc=ai-uk), [4] (https://www.salepepe.it/ricette/contorni/di-verdure/peperonata-ricca-veneto/?googsrc=ai-uk), [5] (https://www.sicilianicreativiincucina.it/la-peperonata/?googsrc=ai-uk), [6] (https://ricette.donnamoderna.com/peperonata-in-salsa?googsrc=ai-uk)
+
+Procedimento
+
+1. Prepara le verdure: pulisci i peperoni eliminando semi e filamenti interni e tagliali a falde o strisce; affetta i cipollotti. [1] (https://www.sicilianicreativiincucina.it/la-peperonata/?googsrc=ai-uk), [2] (https://ricette.giallozafferano.it/Peperonata.html?googsrc=ai-uk)
+2. Stufa la base: in un tegame capiente scalda l'olio con l'aglio e la parte bianca dei cipollotti a fuoco dolce per qualche minuto finché non si ammorbidiscono (senza bruciare). [1] (https://www.soniaperonaci.it/peperonata/?googsrc=ai-uk), [2] (https://www.facebook.com/cucinafunzionale/videos/peperonata-con-cipolle-e-pomodoro-ricetta-qui-%EF%B8%8F-ingredienti1kg-peperoni100g-cipo/4329166857350875/?googsrc=ai-uk), [3] (https://ricette.giallozafferano.it/Peperonata.html?googsrc=ai-uk), [4] (https://www.sicilianicreativiincucina.it/la-peperonata/?googsrc=ai-uk)
+3. Unisci i peperoni: aggiungi i peperoni e un pizzico di sale, mescola e fai insaporire per circa 10–15 minuti. [1] (https://ricette.giallozafferano.it/Peperonata.html?googsrc=ai-uk), [2] (https://www.sicilianicreativiincucina.it/la-peperonata/?googsrc=ai-uk)
+4. Aggiungi la salsa: versa la passata o i pelati (se vuoi una consistenza più liscia, puoi frullarne una parte a fine cottura), copri e cuoci a fuoco dolce per 15–20 minuti mescolando ogni tanto. [1] (https://ricette.giallozafferano.it/Peperonata.html?googsrc=ai-uk), [2] (https://www.sicilianicreativiincucina.it/la-peperonata/?googsrc=ai-uk), [3] (https://ricette.donnamoderna.com/peperonata-in-salsa?googsrc=ai-uk), [4] (https://www.fattoincasadabenedetta.it/ricetta/peperonata/?googsrc=ai-uk)
+5. Chiusura con i cipollotti: negli ultimi 3–5 minuti unisci la parte verde dei cipollotti, regola di sale/pepe e fai restringere scoperto se la salsa è troppo liquida. A fuoco spento completa con il basilico. [1] (https://www.soniaperonaci.it/peperonata/?googsrc=ai-uk), [2] (https://ricette.giallozafferano.it/Peperonata.html?googsrc=ai-uk), [3] (https://www.sicilianicreativiincucina.it/la-peperonata/?googsrc=ai-uk)
+
+Varianti e conservazione
+
+• Più ricca o per condire la pasta: puoi ispirarti alla ricetta di peperonata in salsa su Donna Moderna (aggiungendo capperi) oppure seguire la versione di peperonata di Fatto in casa da Benedetta per un contorno veloce con pane casareccio.
+• Conservazione: in frigorifero in contenitore ermetico per 2–3 giorni; il sapore spesso migliora il giorno dopo. [1] (https://www.soniaperonaci.it/peperonata/?googsrc=ai-uk), [2] (https://www.youtube.com/watch?v=7SmhYqOvAvk&googsrc=ai-uk), [3] (https://ricette.giallozafferano.it/Peperonata.html?googsrc=ai-uk), [4] (https://www.sicilianicreativiincucina.it/la-peperonata/?googsrc=ai-uk), [5] (https://ricette.donnamoderna.com/peperonata-in-salsa?googsrc=ai-uk), [6] (https://www.fattoincasadabenedetta.it/ricetta/peperonata/?googsrc=ai-uk)
+Se vuoi vedere idee pratiche su come trasformare la peperonata anche in condimento o sugo, dai un'occhiata a questi video:
+
+
+---
+
+# Caramelized Pears 
+
+## [How do I caramelize some pears I have around?](https://share.google/aimode/RboBWyY8e9YvvOx1E)  
+
+
+The fastest way to caramelize pears is in a skillet over medium heat with butter, sugar, and a splash of water for about 8–10 minutes until golden and tender. You can check out the Martha Stewart Quick and Easy Caramelized Pears Recipe for a classic baseline.
+
+What to Use
+
+• Pears: Firm-ripe varieties hold their shape best (think Bartlett, Anjou, or Bosc). Very mushy pears will fall apart.
+• Fat: Unsalted butter (about 1–3 tbsp depending on how many pears you have).
+• Sweetener: Brown sugar for a deeper caramel, white sugar for a crisper crust, or honey/maple syrup for a glossy glaze.
+• Extras (optional): A pinch of salt, vanilla, cinnamon, or a splash of balsamic vinegar or liqueur near the end.
+
+Skillet Method
+
+1. Prep right before cooking: Halve or quarter, core, and slice thick (skins on is fine). Pears brown quickly once cut.
+2. Sear the cut side: Melt butter in a wide skillet (nonstick, cast iron, or stainless) over medium heat. Lay the pears flat in a single layer without crowding.
+3. Add sugar & build the glaze: Sprinkle or stir in sugar (plus a small splash of water if using a pan sauce approach). Let it bubble until the edges turn amber.
+4. Flip & finish: Turn the pears over and cook a few more minutes until tender and coated, then pull the pan off the heat so the caramel doesn't turn bitter. Stir in vanilla or a pinch of salt right at the end.
+
+Other Quick Options
+
+• Broiler or kitchen torch: Good if you want a fast sugar crust on halves or slices with minimal pan babysitting.
+• Honey or maple glaze: Sear first, then simmer a quick mix of honey/maple, butter, and water to spoon over warm pears—great on yogurt, oatmeal, cheese boards, or ice cream.
+
+---
+
 [Pasta e cavolfiore al forno](https://www.misya.info/ricetta/pasta-e-cavolfiore-al-forno.htm)
 
 [Here is the English translation of Flavia Imperatore's **Baked Pasta with Cauliflower** (*Pasta e cavolfiore al forno*) from Misya.info.](https://share.gemini.google/JaKEDQ8STWps)

@@ -1,4 +1,4 @@
-# Plenary Indunges:
+## Plenary Indulgency
 
 [Indulgences: If Jesus Fully Atoned, Why Do We Have Them? | Fr. Chris Alar, MIC Divine Mercy](https://www.youtube.com/watch?v=7Vyn20P7Mf8) 
 
@@ -110,3 +110,41 @@ Common examples include:
 [3] (https://www.oursundayvisitor.com/can-you-get-more-than-one-indulgence-by-praying-the-rosary-in-a-group/),   
 [4] (https://www.catholic.com/tract/indulgences-catholic-answers-guide-to-partial-and-plenary-indulgences),   
 [5] (https://www.facebook.com/groups/779858932051807/posts/8423527234351567/)  
+
+
+---
+
+# Special Indulgencies
+
+---
+
+## The Portiuncula Indulgence (`Pardon of Assisi` or `Perdono d'Assisi`)
+
+[Marian Shrines of the World # 9: St. Mary of the Angels of the Portiuncula FFIPerth](https://www.youtube.com/watch?v=8LduFwFqioY&t=6s)  
+
+The Portiuncula Indulgence (also known as the `Pardon of Assisi` or `Perdono d'Assisi`) is a 
+`Catholic plenary indulgence` tied to `the chapel of Saint Mary of the Angels in Assisi` 
+—where Saint Francis of Assisi prayed and founded the Franciscan movement— and 
+`can be gained annually` `from noon on August 1 to midnight on August 2`. 
+
+[1] (https://www.youtube.com/watch?v=atQRygksWdk), 
+[2] (https://porziuncola.org/il-perdono-della-porziuncola/), 
+[3] (https://it.wikipedia.org/wiki/Perdono_d%27Assisi)
+
+## Quick Background
+
+- Origins: 
+Tradition holds that in 1216, after a vision at the Portiuncula, Francis asked Pope Honorius III for a plenary indulgence for those who visited the little church with true repentance. [1] (https://porziuncola.org/il-perdono-della-porziuncola/), [2] (https://www.youtube.com/watch?v=atQRygksWdk), [3] (https://www.lavitacattolica.it/indulgenza-della-porziuncola/)
+
+• Where it applies: While the Portiuncula itself is in Assisi (inside the Papal Basilica of Saint Mary of the Angels), the August 1–2 indulgence extends more broadly to Franciscan churches and parish churches (as well as cathedrals/other authorized churches under Church norms). You can read more on the Porziuncola Pardon overview or Perdono d'Assisi on Wikipedia. [1] (https://it.wikipedia.org/wiki/Perdono_d%27Assisi), [2] (https://porziuncola.org/il-perdono-della-porziuncola/), [3] (https://porziuncola.org/alla-porziuncola-il-perdono-di-assisi-2026/), [4] (https://www.santantonio.org/it/basilica/eventi/festa-del-perdon-dassisi-santa-maria-degli-angeli-alla-porziuncola)
+
+How It's Typically Gained (for Yourself or the Deceased)
+
+• Church visit (in the window): Visit an eligible church between noon on August 1 and midnight on August 2, and pray the Our Father (Padre Nostro) and the Creed (Credo).
+• Sacramental confession: Go to confession to be in a state of grace (commonly within the eight days before or after).
+• Eucharist: Receive Holy Communion (typically within that same window).
+• Intentions of the Pope: Pray for the Pope's intentions (often an Our Father, Hail Mary, and Glory Be, or another prayer of devotion).
+• Interior disposition: Have a sincere detachment from sin, including venial sin. [1] (https://www.diocesidicremona.it/il-perdon-dassisi-come-ottenere-lindulgenza-plenaria-2-01-08-2025.html), [2] (https://porziuncola.org/il-perdono-della-porziuncola/), [3] (https://it.wikipedia.org/wiki/Perdono_d%27Assisi), [4] (https://www.vocazionefrancescana.org/2026/08/perdon-dassisi-che-cose-lindulgenza-plenaria.html), [5] (https://www.santantonio.org/it/basilica/eventi/festa-del-perdon-dassisi-santa-maria-degli-angeli-alla-porziuncola)
+If you're looking for local parish/Franciscan schedule details around South Tyrol or Italy, check with your local diocese or parish directly, since exact confession and Mass times vary year to year.
+
+---

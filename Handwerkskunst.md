@@ -90,6 +90,8 @@
 
 # NDR Doku
 
+[Niedersachsen: Ein Mega-Kraftwerk wird abgerissen | Die Nordreportage | NDR Doku](https://www.youtube.com/watch?v=t2qYIMUZn5Y)  
+
 [Hausmannskost aus Bienes Schlemmergrill bei Lübeck | Die Nordreportage | NDR Doku - Imbiss im sieben quadratmeter](https://www.youtube.com/watch?v=R-LCD27vKlk)  
 
 ---
